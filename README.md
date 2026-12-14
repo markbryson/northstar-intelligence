@@ -10,14 +10,14 @@ The platform analyzes approximately **1.03 million retail transactions** from th
 
 The dashboard contains six focused analytical views:
 
-- **Overview** — Executive KPI summary with net sales, gross sales, completed orders, customers, average order value, sales trends, returns context, top products, and leading countries.
-- **Sales** — Revenue trends by day, month, or year, with gross sales, net sales, order counts, transaction-row counts, and historical date context.
-- **Products** — Top product performance ranked by net revenue or units sold, with search across the loaded product results.
-- **Customers** — Known-customer, repeat-customer, and customer-revenue metrics with a top-100 customer leaderboard.
-- **Geography** — Country-level performance ranked by net revenue, with a top-100 market view based on source country labels.
-- **Returns** — Return value, returned units, cancellations, and the transaction-row return rate, with denominator definitions kept visible.
+- **Overview** — Executive KPI summary with net sales, gross sales, completed orders, customers, average order value, sales trends, returns context, top products and leading countries
+- **Sales** — Revenue trends by day, month, or year, with gross sales, net sales, order counts, transaction-row counts and historical date context
+- **Products** — Top product performance ranked by net revenue or units sold, with search across the loaded product results
+- **Customers** — Known-customer, repeat-customer and customer-revenue metrics with a top-100 customer leaderboard.
+- **Geography** — Country-level performance ranked by net revenue with a top-100 market view based on source country labels
+- **Returns** — Return value, returned units, cancellations and the transaction-row return rate, with denominator definitions kept visible
 
-All six pages share date and country filters and display loading, empty, and retryable error states.
+All six pages share date and country filters and display loading, empty and retryable error states.
 
 ## Technology stack
 
